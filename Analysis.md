@@ -34,7 +34,7 @@ Progressive enhancement (PE) is a development approach in frontend coding that f
 
 **Add CSS after completing HTM**L: Once the basic structure is in place, I can add fancier features for users with more modern browsers. I use CSS to style the website and JavaScript to make it interactive. These features are like add-ons that enhance the experience but don't break the core functionality for those who can't access them.
 
-**Clear Structure**: I use clear and meaningful HTML elements like headings (<h1>), paragraphs (<p>), and tables (<table>) to structure the content. This way, even without fancy styling, users can understand what's on the page.
+**Clear Structure**: I use clear and meaningful HTML elements like headings h1, paragraphs p , and tables to structure the content. This way, even without fancy styling, users can understand what's on the page.
 
 **Graceful Degradation**:  I test the website in different browsers, including older ones. This ensures the core functionalities I built with basic HTML still work even if the browser can't handle the extra features.
 
